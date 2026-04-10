@@ -12,8 +12,8 @@ The project demonstrates the application of software testing principles, includi
 ## Installation
 1. Clone the repository:
    ```bash
-   git clone <your-repo-url>
-   cd <your-repo-name>
+   git clone <https://github.com/LuleArther/BSE3203-Coursework-Testing>
+   cd <https://github.com/LuleArther/BSE3203-Coursework-Testing>
    ```
 2. Install dependencies:
    ```bash
