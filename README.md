@@ -33,6 +33,6 @@ pytest --html=report.html
 - **Error Handling:** Single post not found (404).
 
 ## Author
-[Your Name]
+Lule Arther
 Bachelor of Science in Software Engineering
 Victoria University
